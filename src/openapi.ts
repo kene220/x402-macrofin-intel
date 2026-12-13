@@ -432,9 +432,9 @@ export function buildOpenApiSpec(
       title: "GovFin & Regulatory Risk Intelligence x402 API",
       version: "1.0.0",
       description:
-        "Pay-per-call x402 v2 multi-chain USDC & Circle Gateway Gasless Nanopayments API delivering authoritative government, financial, regulatory, biotech, scholarly, and geopolitical risk data. Covers SEC EDGAR filings & XBRL financials, US Treasury debt & interest rates, World Bank macro indicators, US Federal Register rules & tariffs, GDELT geopolitical risk sentiment, OpenFDA recalls, ClinicalTrials.gov v2 studies, OpenAlex citations, and USGS/NASA natural hazard alerts.",
+        "Pay-per-call x402 v2 multi-chain USDC & Circle Gateway Gasless Nanopayments API delivering authoritative government, financial, regulatory, biotech, scholarly, and geopolitical risk data. Covers SEC EDGAR filings & XBRL financials, US Treasury debt & interest rates, World Bank macro indicators, US Federal Register rules & tariffs, global geopolitical risk news & sentiment, OpenFDA recalls, ClinicalTrials.gov v2 studies, Crossref/Europe PMC scholarly citations, and USGS/NASA natural hazard alerts.",
       "x-guidance":
-        "Returns authoritative SEC EDGAR company filings and XBRL financials, US Treasury fiscal & World Bank macro series, Federal Register rules/tariffs/executive orders, GDELT geopolitical risk tone, OpenFDA recalls, ClinicalTrials.gov biotech trials, OpenAlex scholarly citations, and USGS/NASA global disaster feeds. Call when an agent needs primary-source financial, compliance, biotech, macro, or supply-chain risk intelligence. Priced $0.004-$0.010 USDC via gasless Circle Gateway Nanopayments (Arc, Polygon, Optimism, Avalanche) or standard x402 on-chain USDC (Base, Arbitrum).",
+        "Returns authoritative SEC EDGAR company filings and XBRL financials, US Treasury fiscal & World Bank macro series, Federal Register rules/tariffs/executive orders, global geopolitical risk news & tone, OpenFDA recalls, ClinicalTrials.gov biotech trials, Crossref/Europe PMC scholarly citations, and USGS/NASA global disaster feeds. Call when an agent needs primary-source financial, compliance, biotech, macro, or supply-chain risk intelligence. Priced $0.004-$0.010 USDC via gasless Circle Gateway Nanopayments (Arc, Polygon, Optimism, Avalanche) or standard x402 on-chain USDC (Base, Arbitrum).",
       contact: {
         email: "xtladf8@gmail.com",
       },
@@ -634,7 +634,7 @@ export function buildX402Manifest(
     version: 2,
     name: "GovFin & Regulatory Risk Intelligence x402 API",
     description:
-      "Multi-chain x402 v2 & Circle Gateway Gasless Nanopayments API for SEC EDGAR filings & XBRL financials, US Treasury & World Bank macro, Federal Register regulations, GDELT geopolitical risk, OpenFDA recalls, ClinicalTrials.gov, OpenAlex citations, and USGS/NASA natural hazard alerts.",
+      "Multi-chain x402 v2 & Circle Gateway Gasless Nanopayments API for SEC EDGAR filings & XBRL financials, US Treasury & World Bank macro, Federal Register regulations, global geopolitical risk news & sentiment, OpenFDA recalls, ClinicalTrials.gov, Crossref/Europe PMC citations, and USGS/NASA natural hazard alerts.",
     contact: "xtladf8@gmail.com",
     docsUrl: `${cleanBase}/docs`,
     openapiUrl: `${cleanBase}/openapi.json`,
@@ -674,7 +674,7 @@ export function buildAgentCard(baseUrl: string, allNetworks: string[]) {
   return {
     name: "GovFin & Regulatory Risk Intelligence x402 API",
     description:
-      "Authoritative primary-source SEC EDGAR, US Treasury, World Bank, Federal Register, GDELT geopolitical risk, OpenFDA, ClinicalTrials.gov, OpenAlex & USGS/NASA hazard intelligence over x402 v2.",
+      "Authoritative primary-source SEC EDGAR, US Treasury, World Bank, Federal Register, global geopolitical risk, OpenFDA, ClinicalTrials.gov, Crossref/Europe PMC & USGS/NASA hazard intelligence over x402 v2.",
     url: cleanBase,
     version: "1.0.0",
     documentationUrl: `${cleanBase}/docs`,
