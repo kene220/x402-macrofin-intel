@@ -1,0 +1,25 @@
+{
+  "name": "x402-macrofin-intel",
+  "version": "1.0.0",
+  "description": "Pay-per-call x402 v2 multi-chain USDC & Circle Gateway Gasless Nanopayments API for SEC EDGAR filings & XBRL financials, US Treasury & World Bank macro data, Federal Register regulations, GDELT geopolitical risk, OpenFDA recalls, ClinicalTrials.gov, OpenAlex citations, and USGS/NASA global hazard alerts.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes wrangler@4 dev",
+    "deploy": "npx --yes wrangler@4 deploy",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/verify-app.mjs"
+  },
+  "dependencies": {
+    "@circle-fin/x402-batching": "^4.0.0",
+    "@x402/core": "^2.34.0",
+    "@x402/evm": "^2.34.0",
+    "@x402/extensions": "^2.34.0",
+    "@x402/hono": "^2.34.0",
+    "hono": "^4.12.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260405.1",
+    "typescript": "^5.8.2"
+  }
+}

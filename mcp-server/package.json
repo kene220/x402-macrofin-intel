@@ -1,0 +1,18 @@
+{
+  "name": "govfin-intel-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for GovFin & Regulatory Risk Intelligence x402 API — gasless Circle Gateway Nanopayments & multi-chain USDC access to SEC EDGAR filings/XBRL, US Treasury, World Bank, Federal Register, GDELT geopolitical risk, OpenFDA recalls, ClinicalTrials.gov, OpenAlex & USGS/NASA hazards.",
+  "type": "module",
+  "bin": {
+    "govfin-intel-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "verify": "node verify-mcp.mjs"
+  },
+  "keywords": ["mcp", "x402", "circle", "nanopayments", "usdc", "sec-edgar", "regulatory", "macro"],
+  "license": "MIT",
+  "dependencies": {
+    "@circle-fin/x402-batching": "^4.0.0"
+  }
+}
